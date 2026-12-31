@@ -1,4 +1,4 @@
-# SmartGauge SG3 firmware
+# PRiMPGAUGE firmware
 
 Compiled programs for a home-made OBD gauge on the Waveshare ESP32-S3-Touch-AMOLED-2.16.
 The gauge reads `latest.txt` when its owner presses CHECK UPDATE.
